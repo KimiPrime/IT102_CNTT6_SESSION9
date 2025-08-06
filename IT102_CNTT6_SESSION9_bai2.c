@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int array[] = {10, 20, 30, 40, 50};
+    int size = sizeof(array) / sizeof(array[0]);
+    int x, found = 0;
+    printf("Nhap vao mot phan tu can tim: ");
+    scanf("%d", &x);
+    for (int i = 0; i < size; i++) {
+        if (array[i] == x) {
+            printf("Vi tri phan tu trong mang la %d\n", i);
+            found = 1;
+            break;
+        }
+    }
+    if (!found) {
+        printf("Phan tu khong ton tai trong mang.\n");
+    }
+    return 0;
+}
